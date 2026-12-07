@@ -38,7 +38,7 @@
 - AI beta site — **[picikot.pages.dev](https://picikot.pages.dev)**
 
 <details open>
-<summary><b>Donations</b></summary>
+<summary><b>Donations thanks!<3</b></summary>
 
 <br>
 
