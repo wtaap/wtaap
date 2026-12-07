@@ -14,15 +14,7 @@
 ---
 
 </div>
-
-### About
-
-```yaml
-role:      minecraft anticheat tester, developer, cheater
-focus:     dev · ui · designing guis
-passion:   love skidding
-```
-
+ 
 ---
 
 ### Working on
@@ -35,7 +27,7 @@ passion:   love skidding
 
 <div align="center">
 
-`Rise` &nbsp; `Drip lite` &nbsp; `Augustus b4` &nbsp; `Vape V4` &nbsp; `Ambient` &nbsp; `Tenacity` &nbsp; `Astralis`
+`Rise` &nbsp; `Drip lite` &nbsp; `Augustus b4` &nbsp; `Vape V4` &nbsp; `Ambient` &nbsp; `Tenacity` &nbsp; `Astralis etc.` 
 
 </div>
 
