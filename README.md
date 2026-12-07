@@ -16,11 +16,11 @@ dev, ui/designing guis, love skidding
 
 my ai beta site: https://picikot.pages.dev
 
-Donate:
+
+<p align="center" style="font-size:1.1em;">
   Solana:3ccKzuueycQE1e1EKcEfPtcCh7XQAPbPsHraCX4jQJ41
   Bitcoin:bc1qxlcredw4aylfwm0t7g2wrjqzwzf8fs8g8vf2mx
   Litecoin:LbiLjShtY1fbkQnwRDDDQqajeYSRHevMuK
-
-
+</p>
 
 
