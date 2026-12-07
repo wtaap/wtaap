@@ -33,10 +33,11 @@ passion:   love skidding
 
 ### Owned clients
 
-| | | | |
-|:--|:--|:--|:--|
-| Rise | Drip lite | Augustus b4 | Vape V4 |
-| Ambient | Tenacity | Astralis | |
+<div align="center">
+
+`Rise` &nbsp; `Drip lite` &nbsp; `Augustus b4` &nbsp; `Vape V4` &nbsp; `Ambient` &nbsp; `Tenacity` &nbsp; `Astralis`
+
+</div>
 
 ---
 
@@ -44,7 +45,7 @@ passion:   love skidding
 
 - AI beta site — **[picikot.pages.dev](https://picikot.pages.dev)**
 
-<details>
+<details open>
 <summary><b>Donations</b></summary>
 
 <br>
