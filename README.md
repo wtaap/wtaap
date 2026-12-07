@@ -9,7 +9,7 @@
  ╚══╝╚══╝    ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝
 ```
 
-`minecraft anticheat tester / developer / cheater`
+`minecraft anticheat tester / developer / cheater / she`
 
 ---
 
